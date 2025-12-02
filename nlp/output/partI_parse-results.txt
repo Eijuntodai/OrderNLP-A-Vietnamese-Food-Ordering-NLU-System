@@ -1,0 +1,80 @@
+======================================================================
+The sentence: tôi muốn đặt 2 phần phở bò hôm nay
+Parsed rule:
+(S
+  (OrderSentence
+    (Subject (Pronoun tôi))
+    (OptWant muốn)
+    (VerbOrder đặt)
+    (QuantityOpt (Quantity (Number 2) (Unit phần)))
+    (Item (Food phở bò))
+    (TimeOpt (TimePhrase hôm nay))
+    (PlaceOpt )))
+======================================================================
+The sentence: đặt 1 phần bún chả tối nay
+Parsed rule:
+(S
+  (OrderSentence
+    (VerbOrder đặt)
+    (QuantityOpt (Quantity (Number 1) (Unit phần)))
+    (Item (Food bún chả))
+    (TimeOpt (TimePhrase tối nay))
+    (PlaceOpt )))
+======================================================================
+The sentence: menu có trà sữa không
+Parsed rule:
+(S (AskMenuSentence menu có (Item (Drink trà sữa)) không))
+======================================================================
+The sentence: có gà rán không
+Parsed rule:
+(S (AskMenuSentence có (Item (Food gà rán)) không))
+======================================================================
+The sentence: thêm 1 ly coca
+Parsed rule:
+(S
+  (AddSentence
+    (VerbAdd thêm)
+    (QuantityOpt (Quantity (Number 1) (Unit ly)))
+    (Item (Drink coca))))
+======================================================================
+The sentence: thêm mì cay
+Parsed rule:
+(S (AddSentence (VerbAdd thêm) (QuantityOpt ) (Item (Food mì cay))))
+======================================================================
+The sentence: tôi hủy 1 phần phở bò
+Parsed rule:
+(S
+  (CancelSentence
+    (Subject (Pronoun tôi))
+    (VerbCancel hủy)
+    (QuantityOpt (Quantity (Number 1) (Unit phần)))
+    (Item (Food phở bò))))
+======================================================================
+The sentence: tôi kiểm tra đơn hàng
+Parsed rule:
+(S
+  (StatusSentence
+    (Subject (Pronoun tôi))
+    (VerbStatus kiểm tra)
+    đơn
+    hàng))
+======================================================================
+The sentence: hủy đơn hàng
+Parsed rule:
+(S (CancelSentence (VerbCancel hủy) đơn hàng))
+======================================================================
+The sentence: giao trưa mai
+Parsed rule:
+(S (DeliverySentence (VerbDelivery giao) (TimePhrase trưa mai)))
+======================================================================
+The sentence: tôi xem đơn hàng
+Parsed rule:
+(S
+  (StatusSentence (Subject (Pronoun tôi)) (VerbStatus xem) đơn hàng))
+======================================================================
+The sentence: ship lúc 18 giờ
+Parsed rule:
+(S
+  (DeliverySentence
+    (VerbDelivery ship)
+    (TimePhrase lúc (Hour 18) giờ)))

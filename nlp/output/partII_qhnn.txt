@@ -1,0 +1,54 @@
+# SENTENCE 1: tôi muốn đặt 2 phần phở bò hôm nay
+INTENT(ORDER)
+SUBJECT("tôi")
+ITEM("phở bò")
+QUANTITY(2, "phần")
+TIME_PHRASE("hôm nay")
+
+# SENTENCE 2: đặt 1 phần bún chả tối nay
+INTENT(ORDER)
+ITEM("bún chả")
+QUANTITY(1, "phần")
+TIME_PHRASE("tối nay")
+
+# SENTENCE 3: menu có trà sữa không
+INTENT(ASK_EXIST)
+ITEM("trà sữa")
+
+# SENTENCE 4: có gà rán không
+INTENT(ASK_EXIST)
+ITEM("gà rán")
+
+# SENTENCE 5: thêm 1 ly coca
+INTENT(ADD_ITEM)
+ITEM("coca")
+QUANTITY(1, "ly")
+
+# SENTENCE 6: thêm mì cay
+INTENT(ADD_ITEM)
+ITEM("mì cay")
+
+# SENTENCE 7: tôi hủy 1 phần phở bò
+INTENT(CANCEL_ITEM)
+ITEM("phở bò")
+QUANTITY(1, "phần")
+
+# SENTENCE 8: tôi kiểm tra đơn hàng
+INTENT(ASK_ORDER_STATUS)
+SUBJECT("tôi")
+
+# SENTENCE 9: hủy đơn hàng
+INTENT(CANCEL_ORDER)
+
+# SENTENCE 10: giao trưa mai
+INTENT(SET_DELIVERY_TIME)
+TIME_PHRASE("trưa mai")
+
+# SENTENCE 11: tôi xem đơn hàng
+INTENT(ASK_ORDER_STATUS)
+SUBJECT("tôi")
+
+# SENTENCE 12: ship lúc 18 giờ
+INTENT(SET_DELIVERY_TIME)
+TIME_PHRASE("lúc 18 giờ")
+

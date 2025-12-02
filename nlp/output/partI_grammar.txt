@@ -1,0 +1,78 @@
+S -> OrderSentence | AskMenuSentence | AddSentence | CancelSentence | DeliverySentence | StatusSentence
+
+OrderSentence -> Subject OptWant VerbOrder QuantityOpt Item TimeOpt PlaceOpt
+OrderSentence -> Subject OptWant VerbOrder Item TimeOpt PlaceOpt
+OrderSentence -> VerbOrder QuantityOpt Item TimeOpt PlaceOpt
+OrderSentence -> VerbOrder Item TimeOpt PlaceOpt
+
+AskMenuSentence -> "có" Item "không" | "menu" "có" Item "không"
+
+AddSentence -> Subject VerbAdd QuantityOpt Item | VerbAdd QuantityOpt Item
+
+CancelSentence -> Subject VerbCancel QuantityOpt Item
+CancelSentence -> VerbCancel QuantityOpt Item
+CancelSentence -> Subject VerbCancel "đơn" "hàng"
+CancelSentence -> VerbCancel "đơn" "hàng"
+
+DeliverySentence -> Subject VerbDelivery TimePhrase
+DeliverySentence -> Subject VerbDelivery Item TimePhrase
+DeliverySentence -> VerbDelivery TimePhrase
+DeliverySentence -> VerbDelivery Item TimePhrase
+
+StatusSentence -> Subject VerbStatus "đơn" "hàng"
+
+Subject -> Pronoun
+
+OptWant -> "muốn" | 
+
+QuantityOpt -> Quantity | 
+
+Quantity -> Number | Number Unit
+
+Number -> "1" | "2" | "3" | "một" | "hai" | "ba"
+
+Unit -> "phần" | "ly" | "tô"
+
+Item -> Food | Drink
+
+Food -> "phở" "bò"
+Food -> "bún" "chả"
+Food -> "gà" "rán"
+Food -> "cơm" "tấm"
+Food -> "bánh" "mì"
+Food -> "mì" "cay"
+Food -> "pizza"
+Food -> "lẩu"
+
+Drink -> "trà" "sữa"
+Drink -> "coca"
+Drink -> "pepsi"
+Drink -> "nước" "suối"
+
+TimeOpt -> TimePhrase | 
+
+TimePhrase -> "hôm" "nay"
+TimePhrase -> "tối" "nay"
+TimePhrase -> "trưa" "nay"
+TimePhrase -> "sáng" "mai"
+TimePhrase -> "trưa" "mai"
+TimePhrase -> "tối" "mai"
+TimePhrase -> "lúc" Hour "giờ"
+
+Hour -> "10" | "11" | "12" | "18" | "19" | "20"
+
+PlaceOpt -> PlacePhrase | 
+
+PlacePhrase -> "ở" "nhà" | "tại" "công" "ty"
+
+Pronoun -> "tôi" | "anh" | "chị" | "em" | "bạn"
+
+VerbOrder -> "đặt" | "gọi"
+
+VerbAdd -> "thêm"
+
+VerbCancel -> "hủy" | "bỏ"
+
+VerbDelivery -> "giao" | "ship"
+
+VerbStatus -> "xem" | "kiểm" "tra"

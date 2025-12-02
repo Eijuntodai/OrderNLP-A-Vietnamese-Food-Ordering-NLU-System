@@ -1,0 +1,36 @@
+# SENTENCE 1: tôi muốn đặt 2 phần phở bò hôm nay
+Đã thêm 2 tô phở bò vào đơn hàng của bạn.
+
+# SENTENCE 2: đặt 1 phần bún chả tối nay
+Đã thêm 1 phần bún chả vào đơn hàng của bạn.
+ 
+# SENTENCE 3: menu có trà sữa không
+Có, quán hiện có món trà sữa.
+
+# SENTENCE 4: có gà rán không
+Có, quán hiện có món gà rán.
+
+# SENTENCE 5: thêm 1 ly coca
+Đã thêm 1 lon coca vào đơn hàng của bạn.
+
+# SENTENCE 6: thêm mì cay
+Đã thêm 1 tô mì cay vào đơn hàng của bạn.
+
+# SENTENCE 7: tôi hủy 1 phần phở bò
+Đã hủy 1 tô phở bò khỏi đơn hàng của bạn.
+
+# SENTENCE 8: tôi kiểm tra đơn hàng
+Bạn đã đặt: 1 phở bò, 1 bún chả, 1 coca, 1 mì cay.
+
+# SENTENCE 9: hủy đơn hàng
+Đã hủy toàn bộ đơn hàng của bạn.
+
+# SENTENCE 10: giao trưa mai
+Thời gian giao hàng của bạn đã được đặt vào trưa mai.
+
+# SENTENCE 11: tôi xem đơn hàng
+Hiện bạn chưa đặt món nào.
+
+# SENTENCE 12: ship lúc 18 giờ
+Thời gian giao hàng của bạn đã được đặt vào lúc 18 giờ.
+

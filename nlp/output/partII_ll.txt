@@ -1,0 +1,48 @@
+# SENTENCE 1: tôi muốn đặt 2 phần phở bò hôm nay
+INTENT(ORDER)
+LOGICAL_FORM: ADD_TO_ORDER(item_id=1, quantity=2)
+
+# SENTENCE 2: đặt 1 phần bún chả tối nay
+INTENT(ORDER)
+LOGICAL_FORM: ADD_TO_ORDER(item_id=2, quantity=1)
+
+# SENTENCE 3: menu có trà sữa không
+INTENT(ASK_EXIST)
+LOGICAL_FORM: CHECK_EXIST(item_id=9)
+
+# SENTENCE 4: có gà rán không
+INTENT(ASK_EXIST)
+LOGICAL_FORM: CHECK_EXIST(item_id=3)
+
+# SENTENCE 5: thêm 1 ly coca
+INTENT(ADD_ITEM)
+LOGICAL_FORM: ADD_TO_ORDER(item_id=10, quantity=1)
+
+# SENTENCE 6: thêm mì cay
+INTENT(ADD_ITEM)
+LOGICAL_FORM: ADD_TO_ORDER(item_id=6, quantity=1)
+
+# SENTENCE 7: tôi hủy 1 phần phở bò
+INTENT(CANCEL_ITEM)
+LOGICAL_FORM: REMOVE_FROM_ORDER(item_id=1, quantity=1)
+
+# SENTENCE 8: tôi kiểm tra đơn hàng
+INTENT(ASK_ORDER_STATUS)
+LOGICAL_FORM: GET_ORDER_STATUS()
+
+# SENTENCE 9: hủy đơn hàng
+INTENT(CANCEL_ORDER)
+LOGICAL_FORM: CLEAR_ORDER()
+
+# SENTENCE 10: giao trưa mai
+INTENT(SET_DELIVERY_TIME)
+LOGICAL_FORM: SET_DELIVERY_TIME(time='trưa mai')
+
+# SENTENCE 11: tôi xem đơn hàng
+INTENT(ASK_ORDER_STATUS)
+LOGICAL_FORM: GET_ORDER_STATUS()
+
+# SENTENCE 12: ship lúc 18 giờ
+INTENT(SET_DELIVERY_TIME)
+LOGICAL_FORM: SET_DELIVERY_TIME(time='lúc 18 giờ')
+
